@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Auto Vinicios — mecânica automóvel profissional em Alcabideche. Revisões, pneus, travões e diagnóstico eletrónico.">
+  <title>Auto Vinicios | Mecânica Automóvel</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#inicio" aria-label="Auto Vinicios — início">
+      <img src="logo.png" alt="Logótipo Auto Vinicios">
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="galeria.html">Oficina</a>
+      <a href="#contato">Contato</a>
+      <a class="nav-instagram" href="https://www.instagram.com/oficina_autovinicios/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Auto Vinicios">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="ig-dot" cx="17.5" cy="6.8" r="1"></circle></svg>
+        <span>Instagram</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img class="hero-logo" src="logo.png" alt="Auto Vinicios">
+      <div class="hero-content">
+        <span class="eyebrow">CUIDAMOS DO SEU AUTOMÓVEL</span>
+        <h1>Mecânica Automóvel Profissional</h1>
+        <p>Revisões, pneus, travões e diagnóstico eletrónico.</p>
+        <a class="primary-button" href="https://wa.me/351937652463" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.5-4.7A8.5 8.5 0 1 1 20.5 11.7Z"></path><path d="M8.2 8.1c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.4.7 1.1 1.5 1.9 2 .3.2.5.2.7 0l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .5-1-.2-2.2-.8-3.5-2-1.1-1-1.9-2.3-2.1-3.2-.2-.9.1-1.6.5-2Z"></path></svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <section class="services" id="servicos">
+      <div class="section-heading">
+        <span class="eyebrow">O QUE FAZEMOS</span>
+        <h2>Nossos Serviços</h2>
+        <p>Serviços de manutenção e diagnóstico para manter o seu automóvel em boas condições.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-accent"></div>
+          <div class="service-icon" aria-hidden="true">⚙</div>
+          <h3>Troca de Óleo</h3>
+          <div class="details">
+            <p>Mão de obra troca de óleo <strong>50€ + IVA</strong></p>
+            <p>Mão de obra óleo + 4 filtros <strong>75€ + IVA</strong></p>
+            <p>Mão de obra troca embreagem <strong>300€ + IVA</strong><small>Valor sujeito ao modelo do carro.</small></p>
+            <p>Mão de obra troca distribuição <strong>350€ + IVA</strong><small>Valor sujeito ao modelo do carro.</small></p>
+          </div>
+        </article>
+
+        <article class="card" onclick="toggle(this)">
+          <div class="card-accent"></div>
+          <div class="service-icon" aria-hidden="true">❄</div>
+          <h3>Ar Condicionado</h3>
+          <div class="details">
+            <p>Recarga gás antigo (até 2015) <strong>60€ + IVA</strong></p>
+            <p>A partir de 2016 <strong>130€ + IVA</strong></p>
+          </div>
+          <span class="card-hint">Toque para ver detalhes</span>
+        </article>
+
+        <article class="card" onclick="toggle(this)">
+          <div class="card-accent"></div>
+          <div class="service-icon" aria-hidden="true">◉</div>
+          <h3>Travões</h3>
+          <div class="details">
+            <p>Mão de obra pastilhas frente <strong>50€ + IVA</strong></p>
+            <p>Mão de obra pastilhas traseiro <strong>50€ + IVA</strong></p>
+            <p>Mão de obra pastilhas + discos frente <strong>75€ + IVA</strong></p>
+            <p>Mão de obra pastilhas + discos traseiro <strong>75€ + IVA</strong></p>
+          </div>
+          <span class="card-hint">Toque para ver detalhes</span>
+        </article>
+
+        <article class="card" onclick="toggle(this)">
+          <div class="card-accent"></div>
+          <div class="service-icon" aria-hidden="true">⌕</div>
+          <h3>Diagnóstico</h3>
+          <div class="details">
+            <p>Diagnóstico eletrónico <strong>25€ + IVA</strong></p>
+            <p>Diagnóstico manual <strong>50€/hora + IVA</strong></p>
+          </div>
+          <span class="card-hint">Toque para ver detalhes</span>
+        </article>
+      </div>
+      <p class="price-note">Os valores apresentados referem-se à mão de obra e acrescem de IVA. Alguns serviços podem variar consoante o modelo do veículo.</p>
+    </section>
+
+    <div id="popup" onclick="fechar()" aria-label="Imagem ampliada">
+      <img id="imagemGrande" alt="Imagem ampliada da oficina">
+    </div>
+
+    <section class="booking" id="contato">
+      <div class="booking-container">
+        <div class="booking-form">
+          <span class="eyebrow">FALE CONNOSCO</span>
+          <h2>Peça o seu agendamento</h2>
+          <p class="form-intro">Preencha os seus dados e envie o pedido diretamente pelo WhatsApp.</p>
+
+          <form onsubmit="enviarWhats(event)">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="O seu contacto" required>
+
+            <label for="matricula">Matrícula</label>
+            <input type="text" id="matricula" name="matricula" placeholder="Matrícula do veículo" required>
+
+            <label for="servico">Serviço pretendido</label>
+            <select id="servico" name="servico" required>
+              <option value="">Escolha o serviço</option>
+              <option>Troca de óleo</option>
+              <option>Revisão</option>
+              <option>Carregar gás ar condicionado</option>
+              <option>Travões</option>
+              <option>Diagnóstico</option>
+            </select>
+
+            <label for="data">Data pretendida</label>
+            <input type="date" id="data" name="data">
+
+            <button type="submit">Enviar pedido pelo WhatsApp <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+
+        <div class="booking-info">
+          <div class="booking-info-copy">
+            <span class="eyebrow">A NOSSA OFICINA</span>
+            <h2>Atendimento próximo e profissional</h2>
+            <p>Agende o seu serviço com facilidade. Estamos disponíveis para ajudar a cuidar do seu automóvel.</p>
+          </div>
+          <img src="oficina.jpg" alt="Interior da oficina Auto Vinicios">
+          <a class="text-link" href="galeria.html">Conheça a nossa oficina <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="horario">
+      <div class="info-container">
+        <div class="hours-card">
+          <span class="eyebrow">PLANEIE A SUA VISITA</span>
+          <h2>Horário de funcionamento</h2>
+          <div class="hours-row">
+            <span class="day">Segunda a sexta-feira</span>
+            <strong>09h–13h <i>·</i> 14h–18h</strong>
+          </div>
+          <div class="hours-row closed">
+            <span class="day">Sábados, domingos e feriados</span>
+            <strong>Fechado</strong>
+          </div>
+          <p class="hours-note">Para garantir o melhor atendimento, entre em contacto e agende o seu serviço.</p>
+        </div>
+
+        <div class="instagram-card">
+          <div class="instagram-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="instagram-dot" cx="17.5" cy="6.8" r="1"></circle></svg>
+          </div>
+          <span class="eyebrow">ACOMPANHE A OFICINA</span>
+          <h2>Estamos no Instagram</h2>
+          <p>Veja os nossos trabalhos, acompanhe as novidades e fique por dentro do dia a dia da Auto Vinicios.</p>
+          <a class="instagram-button" href="https://www.instagram.com/oficina_autovinicios/" target="_blank" rel="noopener noreferrer">
+            Seguir @oficina_autovinicios <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Auto Vinicios">
+        <p>Mecânica automóvel profissional.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Contactos</h3>
+        <a href="tel:+351937652463">+351 937 652 463</a>
+        <a href="https://wa.me/351937652463" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <div class="footer-column">
+        <h3>Morada</h3>
+        <p>Rua das Cabanas, nº 15, Armazém F<br>2645-318 — Alcabideche</p>
+      </div>
+      <div class="footer-column">
+        <h3>Redes sociais</h3>
+        <a href="https://www.instagram.com/oficina_autovinicios/" target="_blank" rel="noopener noreferrer">Instagram · @oficina_autovinicios</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="current-year">2026</span> Auto Vinicios. Todos os direitos reservados.</div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/351937652463" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Auto Vinicios pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.5-4.7A8.5 8.5 0 1 1 20.5 11.7Z"></path><path d="M8.2 8.1c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.4.7 1.1 1.5 1.9 2 .3.2.5.2.7 0l.8-.9c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.2.7-2 .5-1-.2-2.2-.8-3.5-2-1.1-1-1.9-2.3-2.1-3.2-.2-.9.1-1.6.5-2Z"></path></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+  <script>
+    const yearElement = document.getElementById('current-year');
+    if (yearElement) yearElement.textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
